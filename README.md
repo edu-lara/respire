@@ -6,9 +6,9 @@
 
 ![Página inicial de Um Respiro de Cada Vez](imagens/home.webp)
 
-Um exercício de respiração guiado para lhe ajudar a diminuir o estresse e a ansiedade.
+Um exercício de respiração guiado para ajudar a diminuir o estresse e a ansiedade.
 
-**Acesse o site:** [eduardolara.com.br](https://www.eduardolara.com.br/)
+**Acesse o site:** [respire.eduardolara.com.br](https://respire.eduardolara.com.br/)
 
 ## Propósito
 
@@ -16,7 +16,7 @@ E se alguns instantes de respiração consciente lhe ajudassem a desacelerar a s
 
 Foi a partir dessa pergunta que desenvolvi este projeto. Um exercício de respiração guiado para ajudar a alivar os momentos de estresse e ansiedade.
 
-Mais do que um exercício, este é um convite para desacelerarmos e voltarmos nossa atenção ao mais importante: nosso presente.
+Mais do que um exercício, este é um convite para desacelerarmos e voltarmos nossa atenção ao mais importante: o nosso presente.
 
 ## Como fazer
 
