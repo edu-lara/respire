@@ -2,7 +2,7 @@
       const TOTAL = 5;
       const phases = [
         { name: 'Inspire', detail: 'suavemente pelo nariz', duration: 4000, className: 'is-inhaling', frequency: 523.25 },
-        { name: 'Expire', detail: 'devagar, sem esforço', duration: 6000, className: 'is-exhaling', frequency: 392 }
+        { name: 'Expire', detail: 'devagar pela boca, sem esforço', duration: 6000, className: 'is-exhaling', frequency: 392 }
       ];
       const visual = document.querySelector('#visual');
       const startButton = document.querySelector('#start');
