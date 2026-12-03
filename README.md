@@ -24,7 +24,7 @@ Mais do que um exercício, este é um convite para desacelerarmos e voltarmos no
 1. Acesse o site: [respire.eduardolara.com.br](https://respire.eduardolara.com.br/)
 2. Encontre uma posição confortável, com as costas apoiadas, se possível.
 3. Se quiser, coloque uma mão sobre o peito e a outra sobre a barriga.
-3. Toque em **Começar exercício**.
+4. Toque em **Começar exercício**.
 5. Inspire suavemente pelo nariz enquanto a barriga cresce.
 6. Expire devagar pela boca, com os lábios em biquinho, enquanto a barriga diminui.
 7. Repita por 5 ciclos. Se preferir, feche os olhos e acompanhe os sinais sonoros.
