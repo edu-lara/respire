@@ -8,6 +8,8 @@
 
 Um exercício de respiração guiado para lhe ajudar a diminuir o estresse e a ansiedade.
 
+**Acesse o site:** [eduardolara.com.br](https://www.eduardolara.com.br/)
+
 ## Propósito
 
 E se alguns instantes de respiração consciente lhe ajudassem a desacelerar a sua mente e a trazer a sua atenção de volta ao presente?
