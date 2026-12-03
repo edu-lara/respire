@@ -105,8 +105,8 @@
         running = true;
         countLabel.textContent = `${TOTAL} ciclos · cerca de 50 s`;
         startButton.textContent = 'Encerrar exercício';
-        orbButton.disabled = true;
-        orbButton.setAttribute('aria-label', 'Exercício em andamento');
+        orbButton.disabled = false;
+        orbButton.setAttribute('aria-label', 'Encerrar exercício');
         runPhase(0);
       });
 
