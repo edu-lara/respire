@@ -6,6 +6,7 @@
       ];
       const visual = document.querySelector('#visual');
       const startButton = document.querySelector('#start');
+      const orbButton = document.querySelector('#orb-start');
       const soundButton = document.querySelector('#sound');
       const soundLabel = document.querySelector('#sound-label');
       const phaseName = document.querySelector('#phase-name');
@@ -67,6 +68,8 @@
         phaseDetail.textContent = 'Volte ao seu ritmo natural';
         announcement.textContent = 'Exercício concluído. Volte ao seu ritmo natural.';
         startButton.textContent = 'Fazer novamente';
+        orbButton.disabled = false;
+        orbButton.setAttribute('aria-label', 'Fazer novamente');
         countLabel.textContent = '5 ciclos concluídos';
         drawProgress();
       }
@@ -92,6 +95,8 @@
           phaseDetail.textContent = 'Respire no seu ritmo';
           announcement.textContent = 'Exercício interrompido. Você pode começar novamente quando quiser.';
           startButton.textContent = 'Começar exercício';
+          orbButton.disabled = false;
+          orbButton.setAttribute('aria-label', 'Começar exercício');
           countLabel.textContent = `${TOTAL} ciclos · cerca de 50 s`;
           drawProgress();
           return;
@@ -100,8 +105,12 @@
         running = true;
         countLabel.textContent = `${TOTAL} ciclos · cerca de 50 s`;
         startButton.textContent = 'Encerrar exercício';
+        orbButton.disabled = true;
+        orbButton.setAttribute('aria-label', 'Exercício em andamento');
         runPhase(0);
       });
+
+      orbButton.addEventListener('click', () => startButton.click());
 
       soundButton.addEventListener('click', () => {
         soundOn = !soundOn;
