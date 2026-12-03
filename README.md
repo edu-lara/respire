@@ -12,7 +12,7 @@ Um exercício de respiração guiado para ajudar a diminuir o estresse e a ansie
 
 E se alguns instantes de respiração consciente lhe ajudassem a desacelerar a sua mente e a trazer a sua atenção de volta ao presente?
 
-Foi a partir dessa pergunta que desenvolvi este projeto. Um exercício de respiração guiado para ajudar a aliviar os momentos de estresse e ansiedade.
+Foi a partir dessa pergunta que desenvolvi este projeto. Um exercício de respiração guiado para ajudar a aliviar em momentos de estresse e ansiedade.
 
 Mais do que um exercício, este é um convite para desacelerarmos e voltarmos nossa atenção ao mais importante: o nosso presente.
 
