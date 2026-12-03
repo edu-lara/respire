@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6ed">
+  <meta name="description" content="Um exercício simples de respiração guiada, com animação e sinais sonoros suaves.">
+  <title>Um respiro de cada vez</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand"><span class="brand-mark" aria-hidden="true"><span></span></span> Um Respiro de Cada Vez</div>
+      <span class="quiet-label">um momento para você</span>
+    </header>
+
+    <main>
+      <section class="copy" aria-labelledby="title">
+        <p class="eyebrow">Respiração guiada</p>
+        <h1 id="title">Um respiro<br>de cada vez.</h1>
+        <p class="intro">Acompanhe o movimento com calma. Inspire quando a forma crescer e expire quando ela diminuir. Não precisa forçar nem prender o ar.</p>
+
+        <div class="session-card" aria-label="Detalhes do exercício">
+          <div class="session-top"><span class="session-title">Um começo tranquilo</span><span class="cycle-count" id="cycle-count">5 ciclos · cerca de 50 s</span></div>
+          <div class="sequence"><span><b>4 s</b> inspirando</span><span class="dot"></span><span><b>6 s</b> expirando</span></div>
+        </div>
+
+        <div class="actions">
+          <button class="primary" id="start" type="button">Começar exercício</button>
+          <button class="sound-button" id="sound" type="button" aria-pressed="true" aria-label="Som ligado">
+            <span class="sound-icon" aria-hidden="true">♫</span><span id="sound-label">Som ligado</span>
+          </button>
+        </div>
+        <p class="note">Cinco ciclos são um bom ponto de partida. Se estiver confortável, você pode repetir. Se sentir tontura ou desconforto, pare e respire normalmente.</p>
+        <p class="sr-only" id="announcement" aria-live="polite">Pronto para começar.</p>
+      </section>
+
+      <section class="visual is-idle" id="visual" aria-label="Animação da respiração">
+        <div class="progress" id="progress" aria-hidden="true"></div>
+        <span class="sun" aria-hidden="true"></span>
+        <div class="scene" aria-hidden="true">
+          <div class="aura"></div>
+          <div class="orb"><div class="orb-inner"></div></div>
+          <div class="ground"></div>
+        </div>
+        <div class="phase" aria-live="off">
+          <span class="phase-name" id="phase-name">Pronto?</span>
+          <span class="phase-detail" id="phase-detail">Encontre uma posição confortável</span>
+        </div>
+      </section>
+    </main>
+    <footer><span>Vá no seu próprio ritmo.</span><span>Você pode parar a qualquer momento.</span><span>Feito por Eduardo Lara</span></footer>
+  </div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
