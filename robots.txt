@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.eduardolara.com.br/sitemap.xml
+Sitemap: https://respire.eduardolara.com.br/sitemap.xml
